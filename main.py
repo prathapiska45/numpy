@@ -1,11 +1,17 @@
 import numpy as np
 
-array = np.array([[1,2,3,4],
-                  [5,6,7,8],
-                  [9,10,11,12],
-                  [13,14,15,16]
-                ])
+#boradcasting allows Numpy to perform operations on arrays
+#with different shapes by virtually expanding dimensions
+#so they match the larger array's shape.
 
-# array[start : end  : step]
+#the dimensions have the same size
+#OR
+#one of the dimensions has a size of 1.
 
-print(array[0 : 3 : 2])
+a1 = np.array([[1,2,3,4]])
+a2  = np.array([[1],[2],[3],[4]])
+
+print(a1.shape)
+print(a2.shape)
+
+print(a1 * a2)
